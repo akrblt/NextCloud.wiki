@@ -1,1 +1,0 @@
-# Configuration de virtual machine
