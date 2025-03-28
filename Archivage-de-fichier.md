@@ -12,17 +12,17 @@ nano /chemin/vers/archivage_30jours.sh
 
 #!/bin/bash
 
-# Définir les variables
+
 DOSSIER_SOURCE="/chemin/vers/dossier/source"
 DOSSIER_ARCHIVE="/chemin/vers/dossier/archive"
 
-# Créer le dossier d'archive s'il n'existe pas
+
 mkdir -p "$DOSSIER_ARCHIVE"
 
-# Trouver et déplacer les fichiers modifiés il y a plus de 30 jours
+
 find "$DOSSIER_SOURCE" -type f -mtime +30 -exec mv {} "$DOSSIER_ARCHIVE" \;
 
-# Optionnel : attribuer les permissions appropriées
+
 chown -R www-data:www-data "$DOSSIER_ARCHIVE"
 chmod -R 750 "$DOSSIER_ARCHIVE"
 
