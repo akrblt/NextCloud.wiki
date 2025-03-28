@@ -19,4 +19,17 @@ It is recommended that a self-signed certificat is used in order to connect to N
 ## App layout
 
 - Browsing folders
-![browsing](https://github.com/user-attachments/assets/46c2f70e-7b70-4301-9349-a885efa76651)
+
+![Browsing folders](https://play-lh.googleusercontent.com/KMpAkGC85mh0uv-7a85lh0Y-pyrdrbFahgmQ_-4Not5MfiXjgYxRkDm35JHTaEZc-2aN=w2560-h1440)
+
+- Navigating
+
+![Vertical sidebar](https://play-lh.googleusercontent.com/TMtSmnBTWOp3wjsZNYR0CD4XOKtHv0lNQCISaIwIFrjAPhLdyVYliF5QZRhSqJqS=w2560-h1440)
+
+- Managing accounts
+
+![Vertical sidebar](https://play-lh.googleusercontent.com/4I7jGWsvjP8n5h9Qm8U_CGHrnl6MT0ZK-5PqltOxZo2WcycFWooMozdIIWKtEE9t9XGQ=w2560-h1440)
+
+- Automatic Upload Feature
+
+![Auto Upload](https://play-lh.googleusercontent.com/xBguKwwTeUumy-CxcndH7oZr_fgB28Cop3CzjIUhlpiCnPTXz6jS6mWOxB-Qdgl8I5df=w2560-h1440)
