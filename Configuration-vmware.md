@@ -11,3 +11,7 @@
 
 ## Set this to when the virtual machine starts.
 ![wm ne yazilacak bitnami kodlari](https://github.com/user-attachments/assets/62daddf8-ab72-4550-8680-066c20ea1a69)
+
+## It is also possible to install Nextcloud manually using commands.
+
+Here is a [guide](https://youtu.be/y4dtcr2NL5M?si=R-R48yCx1nB6HYsJ) on how to install Nextcloud manually on Ubuntu server.
