@@ -2,7 +2,7 @@
 
 ## The Nextcloud app
 
-The Nextcloud app is available on PlayStore for Android devices, on the App Store of IOS devices and allows users to connect to their Nextcloud domain using their credentials and retrieve all available documents for their account.
+The Nextcloud app is available on PlayStore/F-Droid for Android devices, on the App Store of IOS devices and allows users to connect to their Nextcloud domain using their credentials and retrieve all available documents for their account.
 
 ### Features
 
